@@ -1,7 +1,7 @@
 import { Route, BrowserRouter as Router, Routes } from "react-router-dom";
 import { Analytics } from "@vercel/analytics/react";
 
-import { Footer, Navbar } from "./components";
+import { CommandPalette, Footer, Navbar } from "./components";
 import { About, Contact, Home, Projects } from "./pages";
 import { ThemeProvider } from "./context/ThemeContext";
 
@@ -27,6 +27,7 @@ const App = () => {
               }
             />
           </Routes>
+          <CommandPalette />
         </Router>
         <Analytics />
       </main>
