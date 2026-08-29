@@ -11,7 +11,7 @@ export const THEMES = [
 
 export const ThemeProvider = ({ children }) => {
   const [theme, setTheme] = useState(() => {
-    return localStorage.getItem("portfolio-theme") || "light";
+    return localStorage.getItem("portfolio-theme") || "midnight";
   });
 
   useEffect(() => {
