@@ -1,6 +1,6 @@
 import { useState } from "react";
 
-import { CTA } from "../components";
+import { CTA, OrderBookSimulator } from "../components";
 import { projects } from "../constants";
 import { arrow } from "../assets/icons";
 
@@ -72,7 +72,7 @@ const Projects = () => {
       </div>
 
       {/* Projects Grid */}
-      <div className='grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6'>
+      <div className='grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mb-12'>
         {filteredProjects.map((project) => (
           <div
             className='bg-white dark:bg-slate-900/90 rounded-3xl p-6 border border-slate-200/80 dark:border-slate-800 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group relative overflow-hidden'
@@ -151,7 +151,7 @@ const Projects = () => {
       </div>
 
       {filteredProjects.length === 0 && (
-        <div className="text-center py-16 bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800">
+        <div className="text-center py-16 bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 mb-12">
           <p className="text-slate-500 dark:text-slate-400 font-medium text-sm">No projects match your search criteria.</p>
           <button
             onClick={() => { setSearchTerm(""); setSelectedTech("All"); }}
@@ -161,6 +161,11 @@ const Projects = () => {
           </button>
         </div>
       )}
+
+      {/* Live Quant Trading Order Book Interactive Widget */}
+      <div className="mb-12">
+        <OrderBookSimulator />
+      </div>
 
       <hr className='border-slate-200 dark:border-slate-800 my-8' />
 

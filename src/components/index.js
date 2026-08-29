@@ -5,6 +5,7 @@ import Navbar from "./Navbar";
 import Footer from "./Footer";
 import HomeInfo from "./HomeInfo";
 import CommandPalette from "./CommandPalette";
+import OrderBookSimulator from "./OrderBookSimulator";
 
 export {
     CTA,
@@ -13,5 +14,6 @@ export {
     Navbar,
     Footer,
     HomeInfo,
-    CommandPalette
+    CommandPalette,
+    OrderBookSimulator
 }
