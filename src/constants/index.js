@@ -346,13 +346,13 @@ export const projects = [
     {
         iconUrl: pricewise,
         theme: 'btn-back-blue',
-        name: 'NITK IP Geolocation CLI Tool',
-        period: 'March 2024',
-        tech: ['Shell Scripting', 'PHP', 'Linux Networking'],
-        description: 'Developed a lightweight network CLI utility achieving sub-2s query response times on Termux/Linux environments with 50+ active installs. Automated multi-distro dependency resolution for seamless one-step setups, reducing manual diagnostic lookup effort by 80%.',
-        link: 'https://github.com/VaibhavNITK',
+        name: 'GeoPulse Quant Intelligence Suite',
+        period: '2024 – 2025',
+        tech: ['Python', 'Node.js', 'REST API', 'TCP Probe', 'Leaflet.js'],
+        description: 'High-performance network intelligence & geolocation engine with CLI and web dashboard. Features TCP round-trip latency benchmarking, reverse DNS PTR resolution, BGP ASN analysis, and multi-provider REST failover API.',
+        link: 'https://github.com/VaibhavNITK/geopulse-cli',
         featured: true,
-        metrics: 'Sub-2s Query Time | 80% Effort Saved'
+        metrics: 'TCP Latency Benchmarking | Multi-Provider Failover'
     },
     {
         iconUrl: threads,
@@ -397,6 +397,17 @@ export const projects = [
         link: 'https://github.com/IEEE-GoLocal',
         featured: false,
         metrics: 'Real-time Item & Location Check'
+    },
+    {
+        iconUrl: estate,
+        theme: 'btn-back-black',
+        name: '3D Interactive Developer Portfolio',
+        period: '2026',
+        tech: ['React', 'Three.js', 'Tailwind CSS', 'Vite', 'WebGL'],
+        description: 'Immersive 3D portfolio platform built with React, Three.js, React Three Fiber, Tailwind CSS, and Web Analytics. Features dynamic 3D theme lighting (4 Themes), live HFT order book simulator, and Cmd+K command palette.',
+        link: 'https://github.com/VaibhavNITK/Portfolio',
+        featured: true,
+        metrics: '60 FPS 3D WebGL Engine | 4-Theme System'
     }
 ];
 
