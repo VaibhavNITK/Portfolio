@@ -79,7 +79,7 @@ export const cpRatings = [
         rating: "1704",
         color: "from-blue-600 to-indigo-700",
         badgeBg: "bg-blue-100 text-blue-800 border-blue-300",
-        link: "https://codeforces.com/profile/Vaib_Agar"
+        link: "https://codeforces.com/profile/fastenstar"
     },
     {
         platform: "LeetCode",
@@ -95,7 +95,7 @@ export const cpRatings = [
         rating: "1880",
         color: "from-purple-600 to-pink-600",
         badgeBg: "bg-purple-100 text-purple-800 border-purple-300",
-        link: "https://www.codechef.com/"
+        link: "https://www.codechef.com/users/vaibhav_794"
     },
     {
         platform: "GeeksforGeeks",
@@ -103,7 +103,7 @@ export const cpRatings = [
         rating: "2002",
         color: "from-emerald-600 to-teal-700",
         badgeBg: "bg-emerald-100 text-emerald-800 border-emerald-300",
-        link: "https://www.geeksforgeeks.org/"
+        link: "https://www.geeksforgeeks.org/profile/vaibhavagwsx1?tab=activity"
     }
 ];
 
