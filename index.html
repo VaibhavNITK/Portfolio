@@ -1,30 +1,103 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/src/assets/favicon.ico" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Vaibhav Agrawal | Software Engineer @ D. E. Shaw & Co.</title>
-    <meta name="description" content="Portfolio of Vaibhav Agrawal - Software Engineer @ D. E. Shaw & Co., Ex-Microsoft Intern, NITK Surathkal CSE '25. Codeforces Expert (1704), LeetCode Knight (2067)." />
-    <meta name="keywords" content="Vaibhav Agrawal, Software Engineer, DE Shaw, Microsoft, NITK, Computer Science, Codeforces Expert, LeetCode Knight, React, Quantitative Systems, C++" />
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f5f4ef" />
+  <meta name="description" content="Vaibhav Agrawal is a software engineer focused on Python, financial technology, and learning quantitative finance." />
+  <meta property="og:title" content="Vaibhav Agrawal — Software Engineer" />
+  <meta property="og:description" content="Python software engineer building dependable systems and learning quantitative finance." />
+  <meta property="og:type" content="website" />
+  <title>Vaibhav Agrawal — Software Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="wordmark" href="#top" aria-label="Vaibhav Agrawal home"><span class="mark">V<span>.</span></span><span>VAIBHAV AGRAWAL</span></a>
+    <nav aria-label="Main navigation"><a href="#work">Experience</a><a href="#lab">Lab</a><a href="#projects">Projects</a></nav>
+    <div class="top-actions"><span class="availability"><i></i> PYTHON · QUANT LEARNING</span><button class="theme-toggle" aria-label="Switch to dark theme" title="Toggle theme"><span class="theme-icon">◐</span></button><a class="contact-link" href="https://github.com/VaibhavNITK" target="_blank" rel="noopener noreferrer">GitHub <span>↗</span></a><a class="contact-link secondary-contact" href="https://www.linkedin.com/in/vaibhav-agrawal-3037a3223/" target="_blank" rel="noopener noreferrer">LinkedIn <span>↗</span></a></div>
+  </header>
 
-    <!-- Open Graph / Social Media Preview Cards -->
-    <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://portfolio-alpha-peach-95.vercel.app/" />
-    <meta property="og:title" content="Vaibhav Agrawal | Software Engineer @ D. E. Shaw & Co." />
-    <meta property="og:description" content="Software Engineer @ D. E. Shaw & Co., Ex-Microsoft Intern, NITK Surathkal CSE '25. Codeforces Expert (1704) & LeetCode Knight (2067)." />
+  <main id="top">
+    <section class="hero wrap">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-line"></span> SOFTWARE ENGINEERING · QUANT FINANCE LEARNING</div>
+        <h1>Building<br/><em>strong systems.</em></h1>
+        <p class="hero-lede">I build Python software for complex systems. I’m developing my quantitative-finance foundations through small, documented learning projects.</p>
+        <div class="hero-ctas"><a class="button button-dark" href="#projects">Explore my work</a><a class="text-link" href="#lab">Open the quant sandbox</a></div>
+        <div class="hero-foot"><span>HYDERABAD · INDIA</span><span class="mono">PYTHON FIRST · C++ SYSTEMS</span></div>
+      </div>
+      <div class="hero-art" aria-label="Abstract synthetic market paths visualization">
+        <div class="art-top"><span>FIG. 01 / RANDOM WALK</span><span class="live-dot"></span></div>
+        <svg class="hero-chart" viewBox="0 0 640 440" role="img" aria-label="Illustrative geometric Brownian motion paths">
+          <defs><linearGradient id="area" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#d5ff55" stop-opacity=".25"/><stop offset="1" stop-color="#d5ff55" stop-opacity="0"/></linearGradient><clipPath id="clip"><rect x="35" y="20" width="575" height="360"/></clipPath></defs>
+          <g class="grid-lines"><path d="M35 70H610M35 145H610M35 220H610M35 295H610M35 370H610"/><path d="M35 20V380M150 20V380M265 20V380M380 20V380M495 20V380M610 20V380"/></g>
+          <g clip-path="url(#clip)" id="heroPaths"></g>
+          <path class="chart-axis" d="M35 380H610M35 20V380"/><text x="35" y="412">t = 0</text><text x="565" y="412">t = T</text><text x="18" y="34">Sₜ</text>
+          <circle class="chart-pulse" cx="554" cy="156" r="5"/><path class="callout" d="M554 156l-25-28h-70"/><text class="callout-text" x="462" y="121">SYNTHETIC PATH</text>
+        </svg>
+        <div class="art-caption"><span>GEOMETRIC BROWNIAN MOTION</span><span>ILLUSTRATIVE · NO MARKET DATA</span></div>
+          <div class="art-stamp">QUANT<br/>LEARNING</div>
+      </div>
+      <div class="hero-index mono">01 — 04</div>
+    </section>
 
-    <!-- Twitter Card -->
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Vaibhav Agrawal | Software Engineer @ D. E. Shaw & Co." />
-    <meta name="twitter:description" content="Software Engineer @ D. E. Shaw & Co., Ex-Microsoft Intern, NITK Surathkal CSE '25. Codeforces Expert (1704) & LeetCode Knight (2067)." />
+    <section class="ticker" aria-label="Areas of focus"><div class="ticker-track"><span>RELIABLE SYSTEMS</span><b>✳</b><span>MARKET MICROSTRUCTURE</span><b>✳</b><span>STATISTICAL THINKING</span><b>✳</b><span>RESEARCH TOOLING</span><b>✳</b><span>RELIABLE SYSTEMS</span><b>✳</b><span>MARKET MICROSTRUCTURE</span><b>✳</b><span>STATISTICAL THINKING</span><b>✳</b><span>RESEARCH TOOLING</span><b>✳</b></div></section>
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  </head>
-  <body class="bg-slate-50 text-slate-900 font-inter antialiased selection:bg-blue-500 selection:text-white">
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
-  </body>
+    <section class="intro wrap" id="work">
+      <div class="section-kicker"><span>01 / THE THROUGHLINE</span><span>ENGINEER FIRST. RESEARCHER IN THE MAKING.</span></div>
+      <div class="intro-grid"><h2>Good research needs<br/><em>good engineering.</em></h2><div class="intro-body"><p>My work so far has centered on building dependable software in demanding environments. I’m extending that foundation toward the questions that interest me most: how markets work, how models behave, and how to turn a sound idea into a robust system.</p><p class="muted">A direction, not a claim of expertise. The research below is exploratory and uses synthetic data.</p></div></div>
+      <div class="experience">
+        <div class="experience-head"><span>EXPERIENCE & EDUCATION</span><span class="mono">INDIA · GLOBAL TEAMS</span></div>
+        <article class="experience-row"><div class="exp-index">01</div><div><h3>D. E. Shaw &amp; Co.</h3><p>Member of Technical Staff · Financial technology</p></div><div class="exp-note">Jun 2025 — Present · Develop Python services and full-stack tools for financial workflows, using SQL Server, MongoDB, Redis and React/Redux.</div><span class="exp-arrow" aria-hidden="true">↗</span></article>
+        <article class="experience-row"><div class="exp-index">02</div><div><h3>Incident NITK</h3><p>Website Lead · Part-time</p></div><div class="exp-note">Dec 2024 — Mar 2025 · Led development and management of the official event website.</div><a class="exp-arrow" href="https://incident.nitk.ac.in/" target="_blank" rel="noopener noreferrer" aria-label="Visit Incident NITK website">↗</a></article>
+        <article class="experience-row"><div class="exp-index">03</div><div><h3>MACS-G Solutions</h3><p>Full Stack Developer Intern</p></div><div class="exp-note">Aug 2024 — Nov 2024 · Built pages for an AI worker-safety product that checks helmets and other required protective equipment.</div><span class="exp-arrow" aria-hidden="true">↗</span></article>
+        <article class="experience-row"><div class="exp-index">04</div><div><h3>Microsoft</h3><p>Software Engineer Intern</p></div><div class="exp-note">May 2024 — Jul 2024 · Built SharePoint Online storage-management features with React, Fluent UI and Redux; integrated APIs for storage information.</div><span class="exp-arrow" aria-hidden="true">↗</span></article>
+        <article class="experience-row"><div class="exp-index">05</div><div><h3>NITK Winter of Code</h3><p>Full-stack Developer · Team project</p></div><div class="exp-note">Dec 2023 — Feb 2024 · Worked with a team on ExamArchive, a MERN application; team implemented authentication and tested core workflows.</div><span class="exp-arrow" aria-hidden="true">↗</span></article>
+        <article class="experience-row education-row"><div class="exp-index">EDU</div><div><h3>NITK Surathkal</h3><p>B.Tech. · Computer Science &amp; Engineering</p></div><div class="exp-note">2021 — 2025</div><span class="exp-arrow" aria-hidden="true">↗</span></article>
+      </div>
+    </section>
+
+    <section class="lab" id="lab"><div class="wrap lab-wrap">
+      <div class="section-kicker light"><span>02 / THE LEARNING SANDBOX</span><span>EDUCATIONAL DEMOS · NOT TRACK RECORDS</span></div>
+      <div class="lab-heading"><div><div class="eyebrow"><span class="eyebrow-line"></span> LEARNING QUANTITATIVE FINANCE</div><h2>Models are ideas.<br/><em>Make them tangible.</em></h2></div><p>Small interactive exercises for learning model assumptions. Change an input and see how the result responds.</p></div>
+      <div class="sim-grid">
+        <article class="sim-card"><div class="sim-top"><span class="sim-label">01 / STOCHASTIC PROCESS</span><span class="tag">SYNTHETIC DEMO</span></div><h3>Geometric Brownian Motion</h3><p class="sim-desc">A simple model for a positive-valued price process, simulated with discrete steps in log space.</p>
+          <div class="chart-box"><canvas id="gbmChart" aria-label="Synthetic price paths chart"></canvas><div class="chart-legend"><span><i class="legend-lime"></i>One simulated path</span><span><i class="legend-gray"></i>Expected price E[Sₜ]</span></div></div>
+          <div class="controls"><label>Drift μ <output id="muOut">8%</output><input id="mu" type="range" min="-20" max="30" value="8" step="1"/></label><label>Volatility σ <output id="sigmaOut">24%</output><input id="sigma" type="range" min="5" max="80" value="24" step="1"/></label><label>Horizon T <output id="horizonOut">1 yr</output><input id="horizon" type="range" min="1" max="5" value="1" step="1"/></label></div>
+          <div class="sim-foot"><span>STARTING VALUE <b>100</b></span><span>PATHS <b>1 illustrative draw</b></span><button id="reroll" class="reroll">Resimulate <span>↻</span></button></div>
+          <p class="formula">dSₜ / Sₜ = μ dt + σ dWₜ</p>
+        </article>
+        <article class="sim-card option-card"><div class="sim-top"><span class="sim-label">02 / OPTION PRICING</span><span class="tag">BLACK–SCHOLES</span></div><h3>European call value</h3><p class="sim-desc">Closed-form Black–Scholes price under its assumptions: lognormal underlying, constant rates and volatility, no dividends.</p>
+          <div class="option-value"><span>MODEL PRICE</span><strong id="callPrice">$9.93</strong><small>per share · illustrative inputs</small></div>
+          <div class="controls option-controls"><label>Spot S <output id="spotOut">$100</output><input id="spot" type="range" min="50" max="150" value="100" step="1"/></label><label>Strike K <output id="strikeOut">$100</output><input id="strike" type="range" min="50" max="150" value="100" step="1"/></label><label>Volatility σ <output id="volOut">20%</output><input id="vol" type="range" min="5" max="80" value="20" step="1"/></label><label>Time T <output id="timeOut">1.0 yr</output><input id="time" type="range" min="1" max="36" value="12" step="1"/></label></div>
+          <div class="rate-row"><span>Risk-free rate r</span><span>4.00% <small>fixed model assumption</small></span></div><div class="sim-foot"><span>MODEL <b>European call</b></span><span>DIVIDEND <b>0%</b></span></div><p class="formula">C = S N(d₁) − K e<sup>−rT</sup> N(d₂)</p>
+        </article>
+      </div>
+      <div class="lab-disclaimer"><span class="asterisk">✳</span><p>These are educational models, not investment advice or claims about trading performance. They use no live or historical market data. The GBM path is one reproducible draw at a time; the expected line is S₀e<sup>μt</sup>.</p></div>
+    </div></section>
+
+    <section class="projects wrap" id="projects"><div class="section-kicker"><span>03 / PROJECTS &amp; RESEARCH</span><span>BUILT WORK · PLANNED STUDIES · CLEAR LABELS</span></div><div class="projects-head"><h2>Ideas worth<br/><em>working through.</em></h2><p>Selected engineering projects alongside research studies that are still planned. No placeholder results or trading claims.</p></div>
+      <div class="project-list">
+        <article class="project-row"><span class="project-num">01</span><div class="project-meta"><span class="tag tag-current">INDEPENDENT PROJECT</span><span class="project-type">PYTHON · NETWORKING</span></div><div class="project-title"><h3>GeoPulse CLI</h3><p>Python CLI and web demo for DNS, TCP latency measurements, IP geolocation and network diagnostics. Includes concurrent batch tracing and JSON output.</p><div class="project-links"><a href="https://github.com/VaibhavNITK/geopulse-cli" target="_blank" rel="noopener noreferrer">Source code ↗</a><a href="https://geopulse-cli.vercel.app/" target="_blank" rel="noopener noreferrer">Live demo ↗</a></div></div><span class="project-arrow" aria-hidden="true">↗</span></article>
+        <article class="project-row"><span class="project-num">02</span><div class="project-meta"><span class="tag tag-current">EDUCATIONAL PROJECT</span><span class="project-type">C++20 · MARKET SYSTEMS</span></div><div class="project-title"><h3>Limit Order Book</h3><p>Price-time priority matching with cancellations, partial fills, market sweeps and immediate-or-cancel orders. Learning project; no benchmark results claimed.</p><div class="project-links"><a href="https://github.com/VaibhavNITK/Limit-Order-Book" target="_blank" rel="noopener noreferrer">Source code ↗</a></div></div><span class="project-arrow" aria-hidden="true">↗</span></article>
+        <article class="project-row"><span class="project-num">03</span><div class="project-meta"><span class="tag tag-current">TEAM PROJECT</span><span class="project-type">NITK WINTER OF CODE · MERN</span></div><div class="project-title"><h3>ExamArchive</h3><p>Group-built exam-material archive. Worked with the team on authentication using JWT and bcrypt and testing core application workflows.</p></div><span class="project-arrow" aria-hidden="true">↗</span></article>
+        <article class="project-row"><span class="project-num">04</span><div class="project-meta"><span class="tag tag-planned">PLANNED STUDY</span><span class="project-type">MARKET MICROSTRUCTURE</span></div><div class="project-title"><h3>Inside the order book</h3><p>Study spread, depth and queue dynamics using a public limit-order-book dataset.</p></div><span class="project-arrow" aria-hidden="true">↗</span></article>
+        <article class="project-row"><span class="project-num">05</span><div class="project-meta"><span class="tag tag-planned">PLANNED STUDY</span><span class="project-type">STATISTICS</span></div><div class="project-title"><h3>When a signal survives</h3><p>Explore multiple testing, walk-forward validation and the cost of data snooping.</p></div><span class="project-arrow" aria-hidden="true">↗</span></article>
+        <article class="project-row"><span class="project-num">06</span><div class="project-meta"><span class="tag tag-planned">PLANNED BUILD</span><span class="project-type">PYTHON · EXPERIMENT TOOLING</span></div><div class="project-title"><h3>A reproducible experiment</h3><p>A small Python project for deterministic runs, documented assumptions and clear baselines.</p></div><span class="project-arrow" aria-hidden="true">↗</span></article>
+      </div>
+      <div class="coding-profiles"><div><span class="coding-kicker">ONGOING PRACTICE</span><h3>Competitive programming</h3><p>I keep solving problems and maintaining both profiles alongside project work.</p></div><div class="coding-links"><a href="https://leetcode.com/u/Vaib_Agar/" target="_blank" rel="noopener noreferrer"><span>LeetCode</span><small>Problem-solving profile</small><b>↗</b></a><a href="https://codeforces.com/profile/fastenstar" target="_blank" rel="noopener noreferrer"><span>Codeforces</span><small>Competitive programming profile</small><b>↗</b></a></div></div>
+      <div class="notes-callout"><span class="notes-icon">↳</span><div><h3>Notes, when they’re ready.</h3><p>Short write-ups will live here with data sources, assumptions, methodology and code. No placeholder results.</p></div><span class="tag tag-planned">COMING LATER</span></div>
+    </section>
+
+    <section class="closing"><div class="wrap closing-inner"><div class="eyebrow"><span class="eyebrow-line"></span> CURIOUS BY DEFAULT</div><h2>Let’s build something<br/><em>that holds up.</em></h2><a class="button button-lime" href="https://www.linkedin.com/in/vaibhav-agrawal-3037a3223/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn <span>↗</span></a><div class="closing-mark" aria-hidden="true">V.</div></div></section>
+  </main>
+  <footer class="footer wrap"><a class="wordmark" href="#top"><span class="mark">V<span>.</span></span><span>VAIBHAV AGRAWAL</span></a><span>SOFTWARE · QUANTITATIVE FINANCE · RESEARCH</span><div><a href="https://github.com/VaibhavNITK" target="_blank" rel="noopener noreferrer">GITHUB ↗</a><a href="https://www.linkedin.com/in/vaibhav-agrawal-3037a3223/" target="_blank" rel="noopener noreferrer">LINKEDIN ↗</a></div><span class="footer-copy">© 2026</span></footer>
+  <script type="module" src="./app.js"></script>
+</body>
 </html>
